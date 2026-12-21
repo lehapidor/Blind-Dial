@@ -67,4 +67,4 @@ Installation
 
 Install BepInEx 5 for Scam Line.
 
-Place BlindDial.dll in: <Game folder>/BepInEx/plugins/BlindDial.dll<img width="1254" height="1254" alt="BlindDial" src="https://github.com/user-attachments/assets/f8a7e401-21be-400c-9fec-67dc13614e62" />
+Place BlindDial.dll in: <Game folder>/BepInEx/plugins/BlindDial.dll
