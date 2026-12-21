@@ -1,7 +1,8 @@
 # Blind-Dial
 Scam Line: ! NEW ROUND - BLIND DIAL !
+!!! ADAPTED FOR RUSSIAN AND ENGLISH !!!
 
-<img width="1254" height="1254" alt="BlindDial" src="https://github.com/user-attachments/assets/9b1f2a6e-21dd-4335-8d02-735c4c55de40" />
+<img width="256" height="256" alt="BlindDial-fotor-bg-remover-20261221152428" src="https://github.com/user-attachments/assets/69e22ba8-0ec6-474e-9cda-2c3a7e2add00" />
 
 Русская версия
 
